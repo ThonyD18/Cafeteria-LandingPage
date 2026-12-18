@@ -7,11 +7,6 @@
 
 body{
     background-color: #FFF8F7;
-    
-}
-
-:root{
-
 }
 
 /*================ Nav-Bar =================*/
@@ -124,8 +119,4 @@ nav{
 .imagen-texto{
     margin-left: 7px;
     padding: 15px;
-}
-
-.panaderia-imagen{
-    
 }
